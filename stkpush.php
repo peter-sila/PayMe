@@ -113,4 +113,5 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $errors['stkpush_fail'] = 'MPESA failed to initiate your request. TRY AGAIN';
     }
 }
+
 ?>
