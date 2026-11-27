@@ -23,7 +23,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     }
 
     // Clean phone number
-    $phone = preg_replace('/\D/', '', $phone); // remove all non-digits
+    $phone = preg_replace('/\D/', '', $phone);
     $phoneNumber = '254' . substr($phone, -9);
 
     // M-Pesa API credentials
